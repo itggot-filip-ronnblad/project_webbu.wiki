@@ -1,4 +1,15 @@
 
+# 2018-02-02
+
+## Vad har jag gjort idag?
+Idag har jag placerat ut element i mitt gridsystem, gjort loggan i photoshop, lagt in en bild till huvudsidan och eftersom att jag nu var klar med stilguiden i gränsnittsdesignen har jag även ändrat färgerna på de olika elementen.
+
+## Vad var svårt?
+Idag hade jag problem med att få napparna att se ut som jag ville och vara på rätt plats. Detta löste jag med att göra ett nytt grid i naven med tre kolumner vilket gjorde att jag kunde placera ut de tre knapparna i naven utan problem.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta med detaljer på första sidan. Till exempel så är logg in knappen alldeles för stor. Jag vill även få klart min footer och kanske ändra proportioner på bilden. 
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
