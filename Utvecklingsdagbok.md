@@ -1,4 +1,15 @@
 
+# 2018-02-09
+
+## Vad har jag gjort idag?
+Idag har jag gjort klart min första sida med footer och text på bilden. Jag har även länkat till ett nytt html dokument som jag ska använda till sidan där man ska registrera sig.
+
+## Vad var svårt?
+För att få knapparna att fungera så var jag tvungen att istället för att lägga ett link element i ett button element var jag tvungen att göra det omvända. Detta gjorde så att alla knapparna blev mycket mindre än va de var innan. Detta problem brottades jag med ett tag. Lösningen var att jag var tvungen att jag i css fick sätta width och height på button till 100% så att den fyllde upp hela platsen den hade i gridsystemet. Innan så anpassades knappens storlek till hur mycket text som var på knapparna.
+
+## Vad ska jag göra nästa gång.
+Nästa gång ska jag fortsätta med register sidan där jag ska göra alla inmatningsfält. 
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
