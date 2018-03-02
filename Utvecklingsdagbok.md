@@ -1,3 +1,15 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+Idag har jag gjort klart min registrera sida. Jag la till alla inmatningsfält chekboxen och acceptera knappen.
+
+## Vad var svårt
+Det svåraste var att få inmatningsfälten till storleken jag ville. Jag ville ha dem lika stora som placeringen jag hade gett dem i gridsystemet. Jag insåg att när jag försökte med width: 100%; så gjorde jag det för diven jag hade gjort för inmatningsfältet istället för i själva inputen.
+
+Jag hade även problem med att titeln på sidan förflyttades lite till vänster. Jag insåg senare att jag av misstag hade gett ett annat element samma klass vilket gjorde att när jag trodde att jag bara ändrade ett element ändrade jag även titeln.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag påbörja nästa sida som antagligen kommer bli översiktssidan där man ser vad man har skrivit innan man accepterar. 
 
 # 2018-02-09
 
