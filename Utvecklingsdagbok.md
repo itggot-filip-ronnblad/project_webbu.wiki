@@ -1,3 +1,14 @@
+# 2018-03-06
+
+## Vad har jag gjort idag?
+I princip resten. Jag gjorde "overview" sidan, "tack" sidan och "log in" sidan. Jag lyckades av någon anledning däremot inte länka log in knappen på varje sida till log in sidan vilket jag ska se om jag kan få hjälp med framöver.
+
+## Vad var svårt?
+Det gick relativt bra denna och stötte inte på någonting som var särskilt svårt.
+
+## Vad ska jag göra nästa gång?  
+Nästa gång ska jag försöka få hjälp med problemet där jag inte kunde länka. Annars är jag så gott som klar.
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
