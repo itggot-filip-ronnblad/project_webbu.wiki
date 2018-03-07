@@ -1,3 +1,14 @@
+# 2018-03-07
+
+## Vad har jag gjort idag?
+Fixat problemet, det var ett </a> för mycket som jag tog bort. JAg löste det själv när jag fått lite vila under natten.
+
+## Vad var svårt?
+Att hitta problemet.
+
+## Vad ska jag göra nästa gång?
+JAG ÄR KLAR!!!!!!
+
 # 2018-03-06
 
 ## Vad har jag gjort idag?
