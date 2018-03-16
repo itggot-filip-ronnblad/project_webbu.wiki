@@ -1,3 +1,14 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+Idag har jag lagt in en Photoshop fil som jag missat. Jag har även börjat implementera stasis och sass. Detta har jag däremot gjort i en sepparat mapp för att fortfarande ha kvar min gamla uppgift för att inte förstöra allting.
+
+## Vad var svårt?
+Att komma ihåg hur man implementerar dessa. Jag använde mig av exemplet i classroom som hjälp för detta.
+
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta med implementationen av Stasis och göra så att allting inte ser fel ut. Detta ska jag göra genom att sätta nya klasser på vissa element.
+
 # 2018-03-07
 
 ## Vad har jag gjort idag?
