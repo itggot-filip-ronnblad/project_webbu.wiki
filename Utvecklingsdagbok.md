@@ -1,3 +1,14 @@
+# 2018-03-23
+
+## Vad har jag gjort idag?
+Idag har jag fortsatt med att implementera scss. Detta har gått hyfsat ok när jag väl fick kolla på alla mina filer. Jag har nu blivit klar med startsidan, registersidan och nästan klar med overviewsidan.
+
+## Vad var svårt?
+Ett stort problem jag stötte på var att bilden på startsidan inte ville anpassa sig till vad jag hade satt den till. Men det jag helt hade glömt var att sätta mitt main element i gridsystemet. Väl när jag gjort det så gick det mycket lättare. Sedan mot slutet har jag också haft ett problem med att det ser ut som att det finns dubbla row-gap i vid sista boxen overview gridsystemet som jag inte vet varför det sker. Detta har jag inte löst än.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta med det problemet och även se till att de andra sidorna också ser bra ut.
+
 # 2018-03-16
 
 ## Vad har jag gjort idag?
