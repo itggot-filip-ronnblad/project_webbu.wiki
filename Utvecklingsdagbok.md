@@ -1,7 +1,7 @@
 # 2018-03-28
 
-## vad har jag gjort idag
-Idag har jag fortsatt med scss och är nu klar med implementeringen så att alla sidorna ser bra ut och ungefär hur de såg ut innan med små justeringar för att göra så att det såg bättre ut. Jag blev klar med overview sidan, tack sidan och log in sidan. 
+## Vad har jag gjort idag
+Idag har jag fortsatt med scss och är nu klar med implementeringen så att alla sidorna ser bra ut och ungefär hur de såg ut innan med små justeringar för att göra så att det såg bättre ut. Jag blev klar med overview sidan, tack sidan och log in sidan. Jag fixade även problemet med dubbla row-gap och problemet var att jag hade satte elementet till rows som egentligen inte fanns så jag satte elementet i den sista raden i gridsystemet. 
 
 ## Vad var svårt?
 Jag hade ett problem med att fortsätt knappen på overview sidan inte fungerade av någon anledning. Jag kollade saker som om jag hade länkat rätt och allt verkade vara i sin ordning. Problemet tog jag sedan reda på var att en del av footern täckte knappen vilket gjorde att jag av någon anledning inte kunde klicka på den. Så jag flyttade upp knapparna lite för att de inte skulle täckas.
